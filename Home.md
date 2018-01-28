@@ -1,10 +1,11 @@
 Welcome to the BrailleApp wiki!
 
-Acknowledgements:
-Microsoft Computer Vision API
+<b>Acknowledgements:<b><br>
+
+Microsoft Computer Vision API<br>
 https://azure.microsoft.com/en-ca/services/cognitive-services/computer-vision/
 
-Liblouis braille translator and back translator
+Liblouis braille translator and back translator<br>
 http://liblouis.org/
 
 HackED2018
